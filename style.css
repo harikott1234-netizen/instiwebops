@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Trebuchet MS", sans-serif;
+  background-color: rgba(199, 222, 243, 0.933);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+.container {
+  width: 93%;           
+  margin: 20px auto 25px;
+  background: #f3f6f7;         
+  padding: 25px;
+  border-radius: 20px;
+  border: 5px solid #cfdd0c;    
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+input,button {
+  padding: 14px;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  outline: none;               
+  font-size: 1rem;
+}
+input {
+  background-color: #ffffff;
+}
+.saveTask {
+  width: 100%;
+  background: #2c1da2;          
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+.saveTask:hover {
+  background:  #1c277b;      
+}
+.tasks {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-direction: row;
+  width: 100%;
+  margin-bottom: 20px;
+}
+.completed-tasks,.incomplete-tasks {
+  width: 43%;
+  background: #f3f6f7;
+  padding: 20px;
+  border-radius: 20px;
+  border: 5px solid #cfdd0c;    
+}
+ul {
+  list-style: none;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+li span {
+  width: 75%;
+  word-wrap: break-word;
+  font-size: 0.95rem;
+}
+.incomplete-tasks li button {
+  width: 25%;
+  padding: 6px;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  background: #28a745;        
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+.incomplete-tasks li button:hover {
+  background: #218838;         
+}
+.clear-all {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #2c1da2;       
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.clear-all:hover {
+  background: #1c277b;        
+}
+@media (max-width: 768px) {
+  .tasks {
+    flex-direction: column;       
+    align-items: center;
+  }
+  .completed-tasks,.incomplete-tasks {
+    width: 90%;                    
+  }
+}

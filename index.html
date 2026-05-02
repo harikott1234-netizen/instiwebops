@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>To‑Do List</h1>
+  <div class="container">
+    <h2>Enter your Task</h2>
+    <div class="card">
+      <input type="text" id="taskInput" placeholder="Name of the task">
+      <button onclick="addTask()" class="saveTask">Save Task</button>
+    </div>
+  </div>
+  <div class="tasks">
+    <div class="container incomplete-tasks">
+      <h2>Incomplete Tasks</h2>
+      <div class="list-uncompleted">
+        <ul id="list-container">
+        </ul>
+      </div>
+    </div>
+    <div class="container completed-tasks">
+      <h2>Completed Tasks</h2>
+      <div class="list-completed">
+        <ul id="completed-list">
+        </ul>
+        <button class="clear-all" onclick="clearAll()">Clear All</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
